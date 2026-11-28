@@ -1,0 +1,7 @@
+{
+  "name": "roblox-relay",
+  "version": "1.0.0",
+  "main": "node.js",
+  "scripts": { "start": "node node.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
